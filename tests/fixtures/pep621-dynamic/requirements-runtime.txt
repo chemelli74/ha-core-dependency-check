@@ -1,2 +1,2 @@
 aiohttp>=3.9
-orjson>=3.10
+meteorjson>=3.10
